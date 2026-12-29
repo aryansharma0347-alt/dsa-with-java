@@ -1,2 +1,2 @@
-# java-dsa-patterns
-Math-based Java pattern printing solutions derived from linear inequalities.
+# dsa-with-java
+Solving DSA in Java from scratch. Patterns, code, and notes.
